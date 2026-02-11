@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hiking Org | Upcoming Events</title>
+    <link href="https://fonts.cdnfonts.com/css/bremlin" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="main-nav">
+        <nav class="container">
+            <div class="logo">LOGO</div>
+            <ul class="nav-links">
+                <li><a href="#">about</a></li>
+                <li><a href="#" class="active">EVENTS</a></li>
+                <li><a href="#">services</a></li>
+                <li><a href="#">store</a></li>
+                <li><a href="#" class="btn-donate">donate</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="upcoming-events">
+            <div class="container">
+                <h2 class="section-title">Upcoming Events</h2>
+                <p class="month-label" id="month-label">October 2026</p>
+
+                <div class="event-hero" id="event-hero">
+                    <div class="event-hero-left">
+                        <div class="date-rail" id="date-rail"></div>
+                        <div class="event-content" id="event-content"></div>
+                    </div>
+                    <div class="event-image" id="event-image" role="img" aria-label="Event photo placeholder"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="challenge-feature" class="full-bleed">
+            <div class="container">
+                <h2 class="display-text">28 DAY CHALLENGE</h2>
+                <p class="section-intro">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas blandit blandit dolor, eu porta justo fringilla et. In lacinia dignissim dolor vitae maximus. Nunc eu neque fringilla arcu tincidunt tempor.</p>
+                <button class="btn-pill">Join the Challenge</button>
+            </div>
+        </section>
+
+        <section class="hikeathon">
+            <div class="container">
+                <div class="hikeathon-header">
+                    <h1>HIKE-A-THON</h1>
+                    <p>Commit to the trail. Track your progress through every milestone. From base camp to the finish line, follow the route and join the community along the way.</p>
+                </div>
+                <div class="hikeathon-route" id="hikeathon-route">
+                    <svg class="route-path" viewBox="0 0 1000 500" role="img" aria-label="Illustrated hiking route showing six milestones from Base Camp to the Finish Line">
+                        <path
+                            d="M30,300 C100,300 130,100 200,100 C270,100 300,320 380,320 C460,320 490,80 560,80 C630,80 660,300 730,300 C800,300 850,150 930,150"
+                            fill="none"
+                            stroke="var(--black)"
+                            stroke-width="3"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                        />
+                    </svg>
+                    <div class="milestone-list" id="milestone-list"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="community-hikes" class="container">
+            <h2 class="display-text text-center">COMMUNITY HIKES</h2>
+            <p class="section-intro text-center">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas blandit blandit dolor, eu porta justo fringilla et. In lacinia dignissim dolor vitae maximus. Nunc eu neque fringilla arcu tincidunt tempor.</p>
+            <div class="photo-strip-wrapper">
+                <div class="photo-strip-line"></div>
+                <div class="photo-strip" id="photo-strip"></div>
+            </div>
+            <div class="text-center">
+                <button class="btn-pill">View Full Gallery</button>
+            </div>
+        </section>
+
+        <section id="quotes" class="container">
+            <div class="quotes-list" id="quotes-list"></div>
+        </section>
+
+        <section class="testimonials">
+            <div class="container">
+                <div class="carousel" role="region" aria-label="Testimonials" aria-live="polite" id="testimonial-carousel">
+                    <button class="carousel-prev" aria-label="Previous testimonial" id="carousel-prev">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="15 18 9 12 15 6"/></svg>
+                    </button>
+                    <div class="carousel-track" id="carousel-track"></div>
+                    <button class="carousel-next" aria-label="Next testimonial" id="carousel-next">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="9 6 15 12 9 18"/></svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="main-footer">
+        <div class="container">
+            <h1 class="footer-logo">FOOTER</h1>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
